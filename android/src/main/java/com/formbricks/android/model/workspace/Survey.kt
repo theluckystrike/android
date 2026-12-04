@@ -16,7 +16,7 @@ public data class LanguageDetail(
     @SerializedName("id") val id: String,
     @SerializedName("code") val code: String,
     @SerializedName("alias") val alias: String?,
-    @SerializedName("projectId") val projectId: String
+    @SerializedName("projectId") val projectId: String? = null
 )
 
 @Serializable
